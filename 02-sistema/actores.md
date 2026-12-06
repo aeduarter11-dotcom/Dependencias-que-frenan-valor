@@ -1,11 +1,2 @@
-# Actores del sistema
-# Los principales actores involucrados en la gestión de dependencias e impedimentos son:
+<img width="4032" height="1906" alt="image" src="https://github.com/user-attachments/assets/92e67441-530b-4b91-9ec1-9f06c7f6c9b4" />
 
-Equipos de trabajo: identifican y gestionan dependencias durante la planificación y ejecución.
-Otros equipos o áreas: proporcionan información, componentes, aprobaciones, accesos o actividades necesarias para avanzar.
-Roles de coordinación y facilitación: apoyan la visibilidad, seguimiento y escalamiento de impedimentos.
-Responsables de producto y priorización: toman decisiones relacionadas con prioridades, alcance y planificación.
-Áreas especializadas o habilitadoras: intervienen en arquitectura, seguridad, infraestructura, ambientes, accesos u otros servicios.
-Instancias de decisión: atienden restricciones que no pueden resolverse directamente entre equipos.
-Clientes y usuarios: pueden verse afectados indirectamente cuando los impedimentos retrasan la entrega de valor.
-El análisis busca comprender cómo interactúan estos actores, sin evaluar el desempeño individual de personas o equipos.
