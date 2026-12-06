@@ -9,7 +9,7 @@ Actualmente se encuentra pendiente la ejecución de EXP-001 para determinar si e
 
 # Avance
 
-Problema definido.
+### Problema definido.
 Intención de transformación definida.
 Propuesta de valor definida.
 Hipótesis formuladas.
