@@ -51,3 +51,20 @@ flowchart LR
     ET --> VAL
     VAL --> CU
     IMP -. puede retrasar .-> VAL
+
+Lectura del mapa
+Los equipos dependen de otros actores para obtener información, servicios, decisiones, accesos, componentes o entregables.
+Las restricciones del sistema pueden contribuir a la aparición de dependencias.
+Una dependencia que no se identifica oportunamente puede convertirse en un impedimento.
+Resolver el caso permite continuar el trabajo, pero no necesariamente elimina la condición que lo originó.
+El análisis posterior podría generar aprendizaje y acciones preventivas.
+La relación entre resolución sin análisis y recurrencia es una hipótesis pendiente de validación.
+
+Validación del diagrama
+Elemento representado	Archivo de referencia
+Actores	02-sistema/actores.md
+Tipos de dependencias	02-sistema/dependencias.md
+Flujo actual	02-sistema/procesos.md
+Posibles restricciones	02-sistema/restricciones.md
+Hipótesis de recurrencia	01-intencion/hipotesis.md
+Experimento para validarla	03-experimentos/EXP-001.md
