@@ -1,3 +1,5 @@
+<img width="1122" height="2268" alt="image" src="https://github.com/user-attachments/assets/6e853b52-1f6d-4220-8628-e1d8719ef119" />
+
 Mapa del sistema
 Este mapa representa los actores, relaciones y posibles restricciones vinculadas con las dependencias e impedimentos entre equipos.
 
