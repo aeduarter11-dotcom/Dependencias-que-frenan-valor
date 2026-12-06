@@ -1,6 +1,6 @@
-```mermaid
-Mapa del sistema
+ Mapa del sistema
 El siguiente mapa representa los principales actores y relaciones vinculadas con las dependencias e impedimentos entre equipos.
+```mermaid
 graph TD
     A[Equipo de trabajo]
     B[Otros equipos]
