@@ -1,2 +1,2 @@
-Mi proyecto
-Repositorio para documentar el proceso de investigación, experimentación, aprendizaje y toma de decisione
+
+<img width="1963" height="2268" alt="image" src="https://github.com/user-attachments/assets/8a02e722-1f0b-42ad-b7d7-3bbf7d955f0e" />
