@@ -1,3 +1,5 @@
+<img width="1610" height="2268" alt="image" src="https://github.com/user-attachments/assets/99566068-7e44-479c-adc8-ebc157f853bc" />
+
 # Mapa del sistema
 El siguiente mapa representa los principales actores y relaciones vinculadas con las dependencias e impedimentos entre equipos.
 ```mermaid
