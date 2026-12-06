@@ -31,14 +31,25 @@ En esta situación, resolver el impedimento puntual continúa siendo necesario, 
 # Cambios esperados
 La transformación busca producir los siguientes cambios:
 
-De	- Hacia
-Identificación tardía de dependencias a	Identificación anticipada
-Atención exclusiva del caso inmediato	a Resolución del caso y análisis de recurrencia
-Información distribuida o aislada	a Información organizada mediante criterios comunes
-Aprendizaje limitado al equipo afectado a	Aprendizaje compartido entre equipos
-Escalamiento principalmente reactivo a	Prevención y atención según el tipo de dependencia
-Suposiciones sobre las causas	a Decisiones basadas en evidencia
-Casos considerados de forma individual	a Reconocimiento de patrones sistémicos
+## De	
+Identificación tardía de dependencias
+Atención exclusiva del caso inmediato
+Información distribuida o aislada
+Aprendizaje limitado al equipo afectado
+Escalamiento principalmente reactivo
+Suposiciones sobre las causas
+Casos considerados de forma individual
+
+## Hacia
+
+Identificación anticipada
+Resolución del caso y análisis de recurrencia
+Información organizada mediante criterios comunes
+Aprendizaje compartido entre equipos
+Prevención y atención según el tipo de dependencia
+Decisiones basadas en evidencia
+Reconocimiento de patrones sistémicos
+
 
 # Intervención propuesta
 La intervención inicial consiste en establecer una práctica sistemática para identificar, registrar, clasificar y analizar dependencias e impedimentos.
