@@ -1,44 +1,56 @@
-Historial de cambios
-Proyecto: Dependencias que frenan valor
+# Historial de cambios
+
+## Proyecto: Dependencias que frenan valor
+
 Este registro documenta la evolución del proyecto, los principales ajustes realizados y los aprendizajes que han orientado su desarrollo.
 
-[En desarrollo] - Diciembre 2026
-Definición del problema
-Se delimitó el problema de las dependencias e impedimentos entre equipos.
-Se identificó la posible recurrencia de situaciones que generan bloqueos, esperas, retrabajo y replanificación.
-Se estableció la necesidad de investigar las causas antes de proponer una solución.
-Intención de transformación
-Se definió la intención de evolucionar de una gestión reactiva hacia una práctica de identificación temprana, aprendizaje y prevención.
-Se identificó el valor esperado para los equipos, la organización y los usuarios.
-Se estableció que la tecnología no será el punto de partida de la intervención.
-Análisis del sistema
-Se identificaron los principales actores y sus relaciones.
-Se describieron las dependencias, procesos y posibles restricciones.
-Se elaboró un mapa del sistema y un flujo de intervención propuesto.
-Investigación e hipótesis
-Se incorporaron antecedentes y fuentes externas sobre gestión de dependencias.
-Se formularon hipótesis de valor, adopción y viabilidad.
-Se reconocieron explicaciones alternativas relacionadas con restricciones estructurales.
-Se diseñó EXP-001 para investigar la recurrencia de dependencias.
-Seguimiento y evaluación
-Se definieron indicadores para medir recurrencia, anticipación, bloqueos y acciones preventivas.
-Se identificó la necesidad de establecer una línea base.
-Se documentaron riesgos, incertidumbres y escenarios alternativos.
-Se preparó una revisión crítica inicial con apoyo de IA.
-Decisiones
-Se estableció mantener el proyecto en fase de investigación.
-Se priorizó la validación de los registros existentes antes de incorporar nuevas herramientas.
-Se planteó realizar un experimento piloto de bajo costo.
-Pendiente
-Verificar la calidad de los registros disponibles.
-Establecer la línea base de los indicadores.
-Ejecutar EXP-001.
-Contrastar las hipótesis con evidencia.
-Identificar los patrones recurrentes, si existen.
-Evaluar posibles acciones preventivas.
-Medir los resultados de la intervención.
-Estado actual
-Fase: investigación y validación.
+## [En desarrollo] - Diciembre 2026
+
+### Definición del problema
+- Se delimitó el problema de las dependencias e impedimentos entre equipos.
+- Se identificó la posible recurrencia de situaciones que generan bloqueos, esperas, retrabajo y replanificación.
+- Se estableció la necesidad de investigar las causas antes de proponer una solución.
+
+### Intención de transformación
+- Se definió la intención de evolucionar de una gestión reactiva hacia una práctica de identificación temprana, aprendizaje y prevención.
+- Se identificó el valor esperado para los equipos, la organización y los usuarios.
+- Se estableció que la tecnología no será el punto de partida de la intervención.
+
+### Análisis del sistema
+- Se identificaron los principales actores y sus relaciones.
+- Se describieron las dependencias, procesos y posibles restricciones.
+- Se elaboró un mapa del sistema y un flujo de intervención propuesto.
+
+### Investigación e hipótesis
+- Se incorporaron antecedentes y fuentes externas sobre gestión de dependencias.
+- Se formularon hipótesis de valor, adopción y viabilidad.
+- Se reconocieron explicaciones alternativas relacionadas con restricciones estructurales.
+- Se diseñó EXP-001 para investigar la recurrencia de dependencias.
+
+### Seguimiento y evaluación
+- Se definieron indicadores para medir recurrencia, anticipación, bloqueos y acciones preventivas.
+- Se identificó la necesidad de establecer una línea base.
+- Se documentaron riesgos, incertidumbres y escenarios alternativos.
+- Se preparó una revisión crítica inicial con apoyo de IA.
+
+### Decisiones
+- Se estableció mantener el proyecto en fase de investigación.
+- Se priorizó la validación de los registros existentes antes de incorporar nuevas herramientas.
+- Se planteó realizar un experimento piloto de bajo costo.
+
+## Pendiente
+
+- Verificar la calidad de los registros disponibles.
+- Establecer la línea base de los indicadores.
+- Ejecutar EXP-001.
+- Contrastar las hipótesis con evidencia.
+- Identificar los patrones recurrentes, si existen.
+- Evaluar posibles acciones preventivas.
+- Medir los resultados de la intervención.
+
+## Estado actual
+
+**Fase: investigación y validación.**
 
 El proyecto cuenta con un planteamiento inicial, hipótesis y un experimento diseñado.
 
