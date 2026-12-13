@@ -1,3 +1,9 @@
+## Presentación del proyecto
+
+- [Presentación HTML](presentacion.html)
+- [Registro de elaboración con IA](registro.md)
+
+
 # Transformación de la gestión de dependencias e impedimentos
 
 ## Integrantes
